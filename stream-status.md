@@ -1,6 +1,6 @@
 ## Stream Health Report
 
-**20/55 streams online** — checked 2026-11-08 12:59 UTC
+**20/55 streams online** — checked 2026-11-15 13:41 UTC
 
 | Group | Channel | Status |
 |-------|---------|--------|
@@ -13,7 +13,7 @@
 | Kids | CBBC HD | ❌ HTTP 403 |
 | Kids | CBeebies HD | ❌ HTTP 403 |
 | Kids | Disney Junior | ⏱️ TIMEOUT |
-| Kids | Nick HD+ | ⏱️ TIMEOUT |
+| Kids | Nick HD+ | ❌ DEAD |
 | Kids | Nick Jr. | ❌ HTTP 404 |
 | Kids | Nickelodeon | ⏱️ TIMEOUT |
 | Malayalam | Amrita TV | ✅ OK |
@@ -78,7 +78,7 @@
   `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/t=3840/v=pv14/b=5070016/main.m3u8`
 - **Disney Junior** (Kids) — ⏱️ TIMEOUT  
   `http://149.71.34.166:8000/play/a00l/index.m3u8`
-- **Nick HD+** (Kids) — ⏱️ TIMEOUT  
+- **Nick HD+** (Kids) — ❌ DEAD  
   `http://116.90.120.157:8000/play/a0i3/index.m3u8`
 - **Nick Jr.** (Kids) — ❌ HTTP 404  
   `http://40.160.24.55/NICK_JR/index.m3u8`
