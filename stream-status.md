@@ -1,6 +1,6 @@
 ## Stream Health Report
 
-**19/55 streams online** — checked 2026-11-22 14:19 UTC
+**19/55 streams online** — checked 2026-11-29 15:17 UTC
 
 | Group | Channel | Status |
 |-------|---------|--------|
@@ -15,7 +15,7 @@
 | Kids | Disney Junior | ⏱️ TIMEOUT |
 | Kids | Nick HD+ | ❌ DEAD |
 | Kids | Nick Jr. | ❌ HTTP 404 |
-| Kids | Nickelodeon | ❌ HTTP 404 |
+| Kids | Nickelodeon | ⏱️ TIMEOUT |
 | Malayalam | Amrita TV | ✅ OK |
 | Malayalam | Asianet | ❌ HTTP 404 |
 | Malayalam | Asianet News | ✅ OK |
@@ -24,7 +24,7 @@
 | Malayalam | Janam TV | ❌ HTTP 404 |
 | Malayalam | Kaumudy TV | ❌ HTTP 404 |
 | Malayalam | Manorama News | ❌ HTTP 404 |
-| Malayalam | Mathrubhumi News | ❌ DEAD |
+| Malayalam | Mathrubhumi News | ❌ HTTP 404 |
 | Malayalam | Mazhavil Manorama | ❌ HTTP 404 |
 | Music | 7S Music | ❌ HTTP 403 |
 | Music | 9XM | ❌ HTTP 404 |
@@ -82,7 +82,7 @@
   `http://116.90.120.157:8000/play/a0i3/index.m3u8`
 - **Nick Jr.** (Kids) — ❌ HTTP 404  
   `http://40.160.24.55/NICK_JR/index.m3u8`
-- **Nickelodeon** (Kids) — ❌ HTTP 404  
+- **Nickelodeon** (Kids) — ⏱️ TIMEOUT  
   `http://tvsen7.aynascope.net/nicklodean/index.m3u8`
 - **Asianet** (Malayalam) — ❌ HTTP 404  
   `https://anet.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starasianet1_live_https/index.m3u8`
@@ -96,7 +96,7 @@
   `https://cdn-3.pishow.tv/live/1237/master.m3u8`
 - **Manorama News** (Malayalam) — ❌ HTTP 404  
   `https://mmtvnews.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvNewsCampaign1/index.m3u8`
-- **Mathrubhumi News** (Malayalam) — ❌ DEAD  
+- **Mathrubhumi News** (Malayalam) — ❌ HTTP 404  
   `https://mathrubhumicdn.vidgyor.com/mathrubhumi-origin/liveabr/playlist.m3u8`
 - **Mazhavil Manorama** (Malayalam) — ❌ HTTP 404  
   `https://cdn-3.pishow.tv/live/1479/master.m3u8`
