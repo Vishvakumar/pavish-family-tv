@@ -1,6 +1,6 @@
 ## Stream Health Report
 
-**19/55 streams online** — checked 2026-12-13 21:05 UTC
+**18/55 streams online** — checked 2026-12-20 11:49 UTC
 
 | Group | Channel | Status |
 |-------|---------|--------|
@@ -13,7 +13,7 @@
 | Kids | CBBC HD | ❌ HTTP 403 |
 | Kids | CBeebies HD | ❌ HTTP 403 |
 | Kids | Disney Junior | ⏱️ TIMEOUT |
-| Kids | Nick HD+ | ❌ DEAD |
+| Kids | Nick HD+ | ⏱️ TIMEOUT |
 | Kids | Nick Jr. | ❌ HTTP 404 |
 | Kids | Nickelodeon | ⏱️ TIMEOUT |
 | Malayalam | Amrita TV | ✅ OK |
@@ -33,7 +33,7 @@
 | Music | MTV India | ⏱️ TIMEOUT |
 | Music | Music India | ❌ HTTP 404 |
 | News | ABP News | ✅ OK |
-| News | Aaj Tak | ✅ OK |
+| News | Aaj Tak | ❌ HTTP 404 |
 | News | Al Jazeera English | ✅ OK |
 | News | DW English | ✅ OK |
 | News | Euronews English | ✅ OK |
@@ -60,7 +60,7 @@
 | UK | ITV2 HD | ❌ HTTP 403 |
 | UK | Sky News | ✅ OK |
 
-### Dead / unreachable streams (36)
+### Dead / unreachable streams (37)
 
 - **Asianet** (Favourites) — ❌ HTTP 404  
   `https://anet.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starasianet1_live_https/index.m3u8`
@@ -78,7 +78,7 @@
   `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/t=3840/v=pv14/b=5070016/main.m3u8`
 - **Disney Junior** (Kids) — ⏱️ TIMEOUT  
   `http://149.71.34.166:8000/play/a00l/index.m3u8`
-- **Nick HD+** (Kids) — ❌ DEAD  
+- **Nick HD+** (Kids) — ⏱️ TIMEOUT  
   `http://116.90.120.157:8000/play/a0i3/index.m3u8`
 - **Nick Jr.** (Kids) — ❌ HTTP 404  
   `http://40.160.24.55/NICK_JR/index.m3u8`
@@ -110,6 +110,8 @@
   `http://103.72.101.252:8080/live/248.m3u8`
 - **Music India** (Music) — ❌ HTTP 404  
   `https://cdn-2.pishow.tv/live/226/master.m3u8`
+- **Aaj Tak** (News) — ❌ HTTP 404  
+  `https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8`
 - **Colors Tamil HD** (Tamil) — ⏱️ TIMEOUT  
   `http://103.72.101.252:8080/live/429.m3u8`
 - **Jaya Max** (Tamil) — ⏱️ TIMEOUT  
