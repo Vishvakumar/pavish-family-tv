@@ -1,6 +1,6 @@
 ## Stream Health Report
 
-**18/55 streams online** — checked 2026-12-20 11:49 UTC
+**18/55 streams online** — checked 2026-12-27 12:52 UTC
 
 | Group | Channel | Status |
 |-------|---------|--------|
@@ -15,7 +15,7 @@
 | Kids | Disney Junior | ⏱️ TIMEOUT |
 | Kids | Nick HD+ | ⏱️ TIMEOUT |
 | Kids | Nick Jr. | ❌ HTTP 404 |
-| Kids | Nickelodeon | ⏱️ TIMEOUT |
+| Kids | Nickelodeon | ❌ HTTP 404 |
 | Malayalam | Amrita TV | ✅ OK |
 | Malayalam | Asianet | ❌ HTTP 404 |
 | Malayalam | Asianet News | ✅ OK |
@@ -82,7 +82,7 @@
   `http://116.90.120.157:8000/play/a0i3/index.m3u8`
 - **Nick Jr.** (Kids) — ❌ HTTP 404  
   `http://40.160.24.55/NICK_JR/index.m3u8`
-- **Nickelodeon** (Kids) — ⏱️ TIMEOUT  
+- **Nickelodeon** (Kids) — ❌ HTTP 404  
   `http://tvsen7.aynascope.net/nicklodean/index.m3u8`
 - **Asianet** (Malayalam) — ❌ HTTP 404  
   `https://anet.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starasianet1_live_https/index.m3u8`
